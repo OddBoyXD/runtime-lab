@@ -1,0 +1,74 @@
+{
+    "languages": {
+        "en": "Englisch",
+        "de": "Deutsch",
+        "ru": "Russisch"
+    },
+    "menu": {
+        "info": {
+            "title": "MalumMenu",
+            "desc": "v{0} ({1}) — Erstellt von Astral"
+        },
+        "tabs": {
+            "debug": "<b>——— Debug ———</b>",
+            "movement": "<b>——— Bewegung ———</b>",
+            "esp": "<b>——— ESP ———</b>",
+            "roles": "<b>——— Roles ———</b>",
+            "ship": "<b>——— Ship ———</b>",
+            "chat": "<b>——— Chat ———</b>",
+            "host": "<b>——— Host ———</b>",
+            "passive": "<b>——— Passiv ———</b>",
+            "other": "<b>——— Andere ———</b>"
+        },
+        "functions": {
+            "go_to_main_menu": "Gehe zum Hauptmenü",
+
+            "noclip": "NoClip",
+            "custom_speed": "Use Custom Speed",
+            "speed_val": "Custom Speed: {0} / 20",
+
+            "no_shadows": "Keine Schatten",
+            "custom_zoom": "Use Custom Zoom",
+            "zoom_val": "Custom Zoom: {0} / 30",
+
+            "complete_my_tasks": "Complete My Tasks",
+
+            "call_meeting": "Call Meeting",
+            "sabotage_reactor": "Sabotiere Reaktor",
+            "open_sabotage_map": "Öffne Sabotage-Karte",
+            "unlock_vents": "Benutze Vents",
+            "kick_vents": "Kicke alle aus Vents",
+            "walk_in_vents": "In Vents laufen",
+
+            "enable_chat": "Aktiviere Chat",
+
+            "force_start_game": "Starte Spiel",
+            "skip_meeting": "Überspringe Meeting",
+
+            "unlock_cosmetics": "Unlock Cosmetics",
+            "full_resolution": "Volle Auflösung",
+            "no_penalties": "Keine Strafen bei Verbindungsabbruch",
+            "disable_analytics": "Disable Analytics",
+
+            "uwuify": "UwU?",
+            "keyboard_mode": "Tastatur-Modus",
+            "keyboard_mode_note": "Benötigt eine physische Tastatur. Touch-Steuerung funktioniert möglicherweise nicht."
+        },
+        "other": {
+            "language": "Select Language",
+            "github_url": "GitHub Repository (Leave a star!)",
+            "discord_url": "Discord Server",
+            "malummenu_url": "Check Out MalumMenu for PC!",
+            "changelog": "Öffne Changelog"
+        },
+        "toasts": {
+            "no_overlay_permission": "Overlay permission is needed to show the menu",
+            "hide_button": "Verstecken",
+            "close_button": "Schließen",
+            "hide_callback": "Icon hidden",
+            "kill_callback": "Menu killed",
+            "exit_game": "Long press button to exit game",
+            "on_locale_changed": "Mod Menü Sprache geändert zu {0}, Spiel neu starten um anzuwenden"
+        }
+    }
+}

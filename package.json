@@ -1,0 +1,58 @@
+{
+    "name": "malummenu-android",
+    "description": "Android Among Us cheat using FRIDA and frida-il2cpp-bridge",
+    "author": "AstralKitsune",
+    "keywords": [
+        "frida",
+        "il2cpp",
+        "unity",
+        "amongus",
+        "modmenu"
+    ],
+    "homepage": "https://github.com/AstralKitsune/MalumMenu-Android#readme",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/AstralKitsune/MalumMenu-Android.git"
+    },
+    "bugs": {
+        "url": "https://github.com/AstralKitsune/MalumMenu-Android/issues"
+    },
+    "license": "GPL-3.0",
+    "main": "src/index.ts",
+    "scripts": {
+        "prepare": "npm run build:release",
+        "build:release": "frida-compile src/index.ts --output dist/agent.js --compress --no-source-maps --verbose",
+        "build:dev": "frida-compile src/index.ts --output dist/agent.js --verbose",
+        "watch": "frida-compile src/index.ts --output dist/agent.js --verbose --watch",
+        "spawn": "frida -U gadget -l dist/agent.js",
+        "spawn:server": "frida -U \"Among Us\" -l dist/agent.js",
+        "lint": "eslint \"src/**\"",
+        "prettier": "prettier --write \"src/**\""
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "@types/frida-gum": "^19.12.0",
+        "@types/node": "^26.6.6",
+        "@typescript-eslint/eslint-plugin": "^8.70.1",
+        "@typescript-eslint/parser": "^8.70.1",
+        "eslint": "^10.14.0",
+        "eslint-config-prettier": "^10.1.8",
+        "frida-compile": "^19.1.0",
+        "globals": "^17.14.0",
+        "jiti": "^2.6.1",
+        "prettier": "^3.9.10",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.72.1"
+    },
+    "dependencies": {
+        "frida-il2cpp-bridge": "^0.14.0",
+        "frida-java-bridge": "^7.0.13",
+        "frida-java-menu": "github:AstralKitsune/frida-java-menu"
+    },
+    "prettier": {
+        "tabWidth": 4,
+        "arrowParens": "avoid",
+        "trailingComma": "none",
+        "printWidth": 160
+    }
+}
